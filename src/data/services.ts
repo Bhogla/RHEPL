@@ -52,7 +52,7 @@ export const services: Service[] = [
     name: 'Rut Filling & Profile Correction',
     tagline: 'Precision cold-mix treatment to eliminate rutting and restore road profile',
     chip: 'Corrective Treatment',
-    image: '/images/svc-rut-filling.png',
+    image: '/images/svc-rut-filling.jpg',
     description: 'RHEPL uses specially designed rut-filling microsurfacing equipment to fill longitudinal ruts and correct cross-sectional profiles on distressed pavements, restoring ride quality and eliminating hydroplaning risks.',
     longDescription: 'Rutting — permanent deformation of the pavement surface — is one of the most common and dangerous defects on high-traffic roads. Water ponds in ruts, causing hydroplaning and aquaplaning at highway speeds. RHEPL\'s rut-filling operation uses a specialised box screed attached to the microsurfacing machine to precisely fill ruts up to 40 mm deep in a single pass. The polymer-modified slurry is levelled flush with the adjacent pavement, then a conventional microsurfacing blanket coat is applied over the entire lane to provide a uniform, skid-resistant final surface.',
     benefits: [
@@ -84,7 +84,7 @@ export const services: Service[] = [
     name: 'Road Marking',
     tagline: 'High-visibility thermoplastic and paint markings for safe road geometry',
     chip: 'Safety Marking',
-    image: '/images/svc-road-marking.png',
+    image: '/images/svc-road-marking.jpg',
     description: 'RHEPL provides comprehensive road marking services using thermoplastic paint, cold-plastic and conventional road marking paint, with glass bead application for retroreflectivity and night-time visibility.',
     longDescription: 'Clear, durable road markings are a critical component of road safety. RHEPL\'s road marking division is equipped with truck-mounted airless spray machines, thermoplastic screed applicators and hand-operated machines for all types of markings. We work to IRC:35 standards and can deliver lane lines, edge lines, centre lines, arrows, legends, zebra crossings, stop lines, chevrons and rumble strips. All thermoplastic markings receive a double application of glass beads — pre-mixed into the compound and drop-on after application — ensuring strong initial and retained retroreflectivity for safe night driving.',
     benefits: [

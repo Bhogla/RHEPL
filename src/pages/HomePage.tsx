@@ -1,10 +1,10 @@
 import { Link } from 'react-router-dom'
 import { useState, useEffect } from 'react'
 import { services } from '../data/services'
-import legacy1 from '../assets/legacy/legacy-1.png'
-import legacy2 from '../assets/legacy/legacy-2.png'
-import legacy3 from '../assets/legacy/legacy-3.png'
-import legacy4 from '../assets/legacy/legacy-4.png'
+import legacy1 from '../assets/legacy/legacy-1.jpg'
+import legacy2 from '../assets/legacy/legacy-2.jpg'
+import legacy3 from '../assets/legacy/legacy-3.jpg'
+import legacy4 from '../assets/legacy/legacy-4.jpg'
 import roadRoller from '../assets/road-roller.png'
 
 const legacyImages = [legacy1, legacy2, legacy3, legacy4]
@@ -71,7 +71,25 @@ function LegacyCarousel() {
   )
 }
 
-const clientLogos = Array.from({ length: 18 }, (_, i) => `/Logos/${i + 1}.PNG`)
+const clientLogos = [
+  '/Logos/1.PNG',
+  '/Logos/2.PNG',
+  '/Logos/3.PNG',
+  '/Logos/4.PNG',
+  '/Logos/5.PNG',
+  '/Logos/7.PNG',
+  '/Logos/8.PNG',
+  '/Logos/9.PNG',
+  '/Logos/10.PNG',
+  '/Logos/11.PNG',
+  '/Logos/12.PNG',
+  '/Logos/13.PNG',
+  '/Logos/14.PNG',
+  '/Logos/15.PNG',
+  '/Logos/16.PNG',
+  '/Logos/17.PNG',
+  '/Logos/18.PNG',
+]
 
 function FigLabel({ code, label }: { code: string; label: string }) {
   return (

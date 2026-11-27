@@ -47,7 +47,7 @@ const projects = [
     location: 'Nagpur, Maharashtra',
     length: '42 km',
     tech: 'Slurry Seal + Road Marking',
-    img: '/images/svc-road-marking.png',
+    img: '/images/svc-road-marking.jpg',
   },
   {
     id: 'p05',
